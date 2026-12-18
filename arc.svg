@@ -1,0 +1,23 @@
+<svg width="150" height="150" viewBox="0 0 26.458333 26.458333" xmlns="http://www.w3.org/2000/svg">
+    <style>
+        @font-face {
+            font-family: 'Red Hat Display';
+            src: url(https://fonts.gstatic.com/s/redhatdisplay/v20/8vIQ7wUr0m80wwYf0QCXZzYzUoTg_T6h.woff2) format('woff2');
+        }
+        text {
+            font-family: "Red Hat Display", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 700;
+            font-style: normal;
+            letter-spacing: -0.05em;
+            font-size: 9px;
+        }
+    </style>
+    <path
+        stroke="#990000"
+        stroke-width="3"
+        fill="none"
+        d="m 9.9163731,23.262272 a 10.583333,10.583333 0 0 1 -4.136803,-2.556684 10.583333,10.583333 0 0 1 -1e-7,-14.9670935 10.583333,10.583333 0 0 1 14.967093,-3e-7 v 0 a 10.583333,10.583333 0 0 1 2.556685,4.1368029" />
+
+    <text x="60%" y="60%" dominant-baseline="middle" text-anchor="middle" font-size="50" fill="#ee0000" font-weight="bold">ARC</text>
+</svg>
